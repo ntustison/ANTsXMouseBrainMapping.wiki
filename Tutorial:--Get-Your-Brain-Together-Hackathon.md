@@ -9,7 +9,13 @@
         * [ANTsPyNet](https://github.com/ANTsX/ANTsPyNet) and [ANTsRNet](https://github.com/ANTsX/ANTsRNet)
     * [Tutorial](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621) (with a focus on transform-based examples).
         * Image-based registration
-        * Weighted landmark-based registration (pairwise and longitudinal)
+        * [Pairwise weighted landmark-based registration](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#landmark-registration)
+            * Linear:  'rigid', 'similarity', "affine', 
+            * Deformable:  'bspline', 'tps', 'diffeo', 'syn', or 'time-varying (tv)'
+                * 'syn' return dictionary provides transforms to "middle" space
+                * 'tv' return dictionary provides velocity field with access to, e.g., ``ants.integrate_velocity_field(...)``
+        * [Longitudinal weighted landmark-based registration](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#velocity-flows-across-point-sets)
+        * Potential SimpleITK port
             * [itkBSplineScatteredDataPointSetToImageFilter](https://itk.org/Doxygen/html/classitk_1_1BSplineScatteredDataPointSetToImageFilter.html)
             * [itkTimeVaryingVelocityFieldIntegrationImageFilter](https://itk.org/Doxygen/html/classitk_1_1TimeVaryingVelocityFieldIntegrationImageFilter.html)
             * [itkInvertDisplacementImageFilter](https://itk.org/Doxygen/html/classitk_1_1InvertDisplacementFieldImageFilter.html)
