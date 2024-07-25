@@ -7,7 +7,14 @@
         * [ANTs](https://github.com/ANTsX/ANTs)
         * [ANTsPy](https://github.com/ANTsX/ANTsPy) and [ANTsR](https://github.com/ANTsX/ANTsR)
         * [ANTsPyNet](https://github.com/ANTsX/ANTsPyNet) and [ANTsRNet](https://github.com/ANTsX/ANTsRNet)
-    * [Tutorial](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621)
+    * [Tutorial](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621) (with a focus on transform-based examples).
+        * Image-based registration
+        * Weighted landmark-based registration (pairwise and longitudinal)
+            * [itkBSplineScatteredDataPointSetToImageFilter](https://itk.org/Doxygen/html/classitk_1_1BSplineScatteredDataPointSetToImageFilter.html)
+            * [itkTimeVaryingVelocityFieldIntegrationImageFilter](https://itk.org/Doxygen/html/classitk_1_1TimeVaryingVelocityFieldIntegrationImageFilter.html)
+            * [itkInvertDisplacementImageFilter](https://itk.org/Doxygen/html/classitk_1_1InvertDisplacementFieldImageFilter.html)
+            * [itkComposeDisplacementFieldsImageFilter](https://itk.org/Doxygen/html/classitk_1_1ComposeDisplacementFieldsImageFilter.html)
+ 
 
 * ANTsPyNet for mouse brain parcellation (3 minutes)
 
