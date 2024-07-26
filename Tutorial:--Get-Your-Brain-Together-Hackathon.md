@@ -3,8 +3,9 @@
 * Topical focus:  other possible transform considerations
     * Symmetric Normalization (SyN) transforms
     * Velocity Field transforms
+    * [The ANTsX Ecosystem for Mapping the Mouse Brain](https://www.biorxiv.org/content/10.1101/2024.05.01.592056v1)
 
-* ANTsX overview and tutorial (15 minutes)
+* ANTsX overview and tutorial (X minutes)
 
     * [Introductory slides](https://figshare.com/ndownloader/files/40673450)
     * ANTsX Ecosystem
@@ -25,7 +26,12 @@
             * [itkInvertDisplacementImageFilter](https://itk.org/Doxygen/html/classitk_1_1InvertDisplacementFieldImageFilter.html)
             * [itkComposeDisplacementFieldsImageFilter](https://itk.org/Doxygen/html/classitk_1_1ComposeDisplacementFieldsImageFilter.html)
  
+* ANTsPyNet for mouse brain parcellation (X minutes)
+    * [Data augmentation](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#data-augmentation)
+    * [ANTsXNet training](https://github.com/ntustison/ANTsXNetTraining)
+    * [Paper](https://github.com/ntustison/ANTsXMouseBrainMapping/tree/main?tab=readme-ov-file#two--and-single-shot-learning-for-mouse-brain-cortical-thickness-measurements)
+    * [Tutorial examples](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#mouse-applications)
 
-* ANTsPyNet for mouse brain parcellation (3 minutes)
-
-* Velocity field-based transforms for longitudinal mappings (5 minutes)
+* Velocity field-based transforms for longitudinal mappings (X minutes)
+    * [Simple Tutorial Example](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#file-b_3_ants_velocity_flows-md)
+    * [DevCCF Velocity Flow Model](https://github.com/ntustison/ANTsXMouseBrainMapping?tab=readme-ov-file#the-devccf-velocity-flow-transformation-model)
