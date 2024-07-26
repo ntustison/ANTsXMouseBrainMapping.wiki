@@ -1,5 +1,9 @@
 [3rd Get Your Brain Together Hackathon - OME-Zarr Coordinate Transforms](https://insightsoftwareconsortium.github.io/GetYourBrainTogether/HCK03_2024_UNC_Hybrid/)
 
+* Topical focus:  other possible transform considerations
+    * Symmetric Normalization (SyN) transforms
+    * Velocity Field transforms
+
 * ANTsX overview and tutorial (15 minutes)
 
     * [Introductory slides](https://figshare.com/ndownloader/files/40673450)
