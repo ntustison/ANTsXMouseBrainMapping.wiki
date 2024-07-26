@@ -8,7 +8,8 @@
         * [itkTimeVaryingVelocityFieldIntegrationImageFilter](https://itk.org/Doxygen/html/classitk_1_1TimeVaryingVelocityFieldIntegrationImageFilter.html)
         * [itkInvertDisplacementImageFilter](https://itk.org/Doxygen/html/classitk_1_1InvertDisplacementFieldImageFilter.html)
         * [itkComposeDisplacementFieldsImageFilter](https://itk.org/Doxygen/html/classitk_1_1ComposeDisplacementFieldsImageFilter.html)
-    * [The ANTsX Ecosystem for Mapping the Mouse Brain](https://www.biorxiv.org/content/10.1101/2024.05.01.592056v1)
+* Application:  [The ANTsX Ecosystem for Mapping the Mouse Brain](https://www.biorxiv.org/content/10.1101/2024.05.01.592056v1)
+
 
 * ANTsX overview and tutorial (X minutes)
 
