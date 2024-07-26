@@ -3,6 +3,11 @@
 * Topical focus:  other possible transform considerations
     * Symmetric Normalization (SyN) transforms
     * Velocity Field transforms
+    * Potential SimpleITK port
+        * [itkBSplineScatteredDataPointSetToImageFilter](https://itk.org/Doxygen/html/classitk_1_1BSplineScatteredDataPointSetToImageFilter.html)
+        * [itkTimeVaryingVelocityFieldIntegrationImageFilter](https://itk.org/Doxygen/html/classitk_1_1TimeVaryingVelocityFieldIntegrationImageFilter.html)
+        * [itkInvertDisplacementImageFilter](https://itk.org/Doxygen/html/classitk_1_1InvertDisplacementFieldImageFilter.html)
+        * [itkComposeDisplacementFieldsImageFilter](https://itk.org/Doxygen/html/classitk_1_1ComposeDisplacementFieldsImageFilter.html)
     * [The ANTsX Ecosystem for Mapping the Mouse Brain](https://www.biorxiv.org/content/10.1101/2024.05.01.592056v1)
 
 * ANTsX overview and tutorial (X minutes)
@@ -20,11 +25,6 @@
                 * 'syn' return dictionary provides transforms to "middle" space
                 * 'tv' return dictionary provides velocity field with access to, e.g., ``ants.integrate_velocity_field(...)``
         * [Longitudinal weighted landmark-based registration](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#velocity-flows-across-point-sets)
-        * Potential SimpleITK port
-            * [itkBSplineScatteredDataPointSetToImageFilter](https://itk.org/Doxygen/html/classitk_1_1BSplineScatteredDataPointSetToImageFilter.html)
-            * [itkTimeVaryingVelocityFieldIntegrationImageFilter](https://itk.org/Doxygen/html/classitk_1_1TimeVaryingVelocityFieldIntegrationImageFilter.html)
-            * [itkInvertDisplacementImageFilter](https://itk.org/Doxygen/html/classitk_1_1InvertDisplacementFieldImageFilter.html)
-            * [itkComposeDisplacementFieldsImageFilter](https://itk.org/Doxygen/html/classitk_1_1ComposeDisplacementFieldsImageFilter.html)
  
 * ANTsPyNet for mouse brain parcellation (X minutes)
     * [Data augmentation](https://gist.github.com/ntustison/12a656a5fc2f6f9c4494c88dc09c5621#data-augmentation)
